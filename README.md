@@ -1,6 +1,6 @@
-# Representaciones Scaleh
+# Ferretería Central
 
-Ferretería "Representaciones Scaleh": catálogo público + registro de clientes + panel de administración.
+"Catálogo web de Ferretería Central: catálogo público + registro de clientes + panel de administración.
 
 ## Stack
 
@@ -16,7 +16,7 @@ Ferretería "Representaciones Scaleh": catálogo público + registro de clientes
 
 ## Arranque rápido
 
-Desde la raíz del proyecto (`representaciones-scaleh`):
+Desde la raíz del proyecto (`ferretería-catalogo`):
 
 ```bash
 # 1. Levantar contenedores (Sail: API en 8080, MySQL en 3307)
